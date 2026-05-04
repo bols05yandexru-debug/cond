@@ -1,0 +1,1 @@
+{"id":1773950680,"date":"2026-03-19 20:04:40","items":[{"id":4,"name":"Тирамису","description":"Крем маскарпоне 80% | Кофейная пропитка 20%","price":500,"image":"images\/tiramisu.jpg","category":"десерты","available":true,"quantity":1}],"total":500,"count":1,"user_email":"admin@dolcevita.com","user_name":"Администратор"}

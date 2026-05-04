@@ -1,0 +1,4 @@
+{"id":1,"name":"Муссовый торт","description":"Бисквит 20% | Воздушный мусс 800%","price":450,"category":"торты","image":"images\/product_1773951707.jpg","available":true}
+{"id":2,"name":"Чизкейк","description":"Сырный крем 90% | Хрустящая основа 10%","price":430,"category":"торты","image":"images\/product_1773951719.jpg","available":true}
+{"id":3,"name":"Эклер","description":"Заварной крем 50% | Сладкое тесто 50%","price":300,"image":"images/eclair.jpg","category":"десерты","available":true}
+{"id":4,"name":"Тирамису","description":"Крем маскарпоне 80% | Кофейная пропитка 20%","price":500,"image":"images/tiramisu.jpg","category":"десерты","available":true}
